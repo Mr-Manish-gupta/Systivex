@@ -1,12 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { 
-  formatAge,
-  formateInstant,
-  formatInstant,
-  pluralize,
-  prettyJson,
-  shortId,
-  titleCaseType, } from '../lib/format.js';
+import { formatAge, formatInstant, pluralize, prettyJson, shortId, titleCaseType } from '../lib/format.js';
 
 describe('formatAge', () => {
   const base = Date.parse('2026-10-14T09:50:00Z');
